@@ -1,0 +1,116 @@
+{
+ "test": {
+  "payments": 125023,
+  "fraud": 53887,
+  "tactics": 24,
+  "sets": 3
+ },
+ "models": {
+  "Five hand-written rules": {
+   "pr_auc": 0.427,
+   "recall": 0.004,
+   "precision": 0.557,
+   "recall_range": [
+    0.0,
+    0.009
+   ]
+  },
+  "Logistic regression": {
+   "pr_auc": 0.916,
+   "recall": 0.249,
+   "precision": 0.971,
+   "recall_range": [
+    0.177,
+    0.371
+   ]
+  },
+  "Random forest": {
+   "pr_auc": 0.999,
+   "recall": 0.963,
+   "precision": 0.993,
+   "recall_range": [
+    0.951,
+    0.972
+   ]
+  },
+  "XGBoost, sender features only": {
+   "pr_auc": 0.993,
+   "recall": 0.896,
+   "precision": 0.992,
+   "recall_range": [
+    0.856,
+    0.949
+   ]
+  },
+  "XGBoost, all features (used in the app)": {
+   "pr_auc": 0.997,
+   "recall": 0.945,
+   "precision": 0.993,
+   "recall_range": [
+    0.926,
+    0.975
+   ]
+  },
+  "XGBoost, deeper and longer": {
+   "pr_auc": 0.997,
+   "recall": 0.947,
+   "precision": 0.993,
+   "recall_range": [
+    0.929,
+    0.98
+   ]
+  },
+  "Anomaly detector (no fraud labels)": {
+   "pr_auc": 0.862,
+   "recall": 0.073,
+   "precision": 0.904,
+   "recall_range": [
+    0.042,
+    0.105
+   ]
+  },
+  "XGBoost + anomaly detector": {
+   "pr_auc": 0.994,
+   "recall": 0.944,
+   "precision": 0.993,
+   "recall_range": [
+    0.923,
+    0.975
+   ]
+  }
+ },
+ "importance": [
+  [
+   "gap_since_last_out",
+   0.488
+  ],
+  [
+   "amount_vs_usual",
+   0.179
+  ],
+  [
+   "amount",
+   0.056
+  ],
+  [
+   "balance_left",
+   0.035
+  ],
+  [
+   "forwarded",
+   0.032
+  ],
+  [
+   "payee_credits",
+   0.027
+  ],
+  [
+   "inflow",
+   0.025
+  ],
+  [
+   "age_minutes",
+   0.025
+  ]
+ ]
+}
